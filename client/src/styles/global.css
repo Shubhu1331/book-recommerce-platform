@@ -1,0 +1,17 @@
+:root {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #f8fafc;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+
